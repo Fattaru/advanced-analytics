@@ -1,0 +1,7 @@
+# Preisdaten nicht veröffentlichen
+*.xlsx
+reBAP*.csv
+preise_stunden.csv
+frage_*.png
+.ipynb_checkpoints/
+.DS_Store
