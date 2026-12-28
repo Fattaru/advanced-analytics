@@ -12,7 +12,7 @@ Lehrmaterial für das Modul *Advanced Analytics* (Master DEB, Hochschule Albstad
 2. *Datei → Kopie in Drive speichern*.
 3. Die Zellen von oben nach unten ausführen (*Umschalt + Enter*).
 
-Netzlast und Temperatur lädt das Jupyter-Notebook automatisch. Die Preisdaten für Kapitel 6 laden Sie selbst herunter, die Anleitung steht im Notebook.
+Netzlast und Temperatur lädt das Jupyter-Notebook automatisch. Für Kapitel 6 brauchen Sie zusätzlich den Link zu den Preisdaten, den Sie in der Lehrveranstaltung erhalten.
 
 ## Inhalt
 
