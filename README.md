@@ -6,6 +6,8 @@ Lehrmaterial für das Modul *Advanced Analytics* (Master DEB, Hochschule Albstad
 
 **Leitfrage:** Wann ist eine bessere Lastprognose auch wirtschaftlich etwas wert?
 
+Gerechnet wird durchgehend in Viertelstunden.
+
 ## Start
 
 1. Auf die Schaltfläche *Open in Colab* klicken und mit einem Google-Konto anmelden.
@@ -20,7 +22,7 @@ Netzlast und Temperatur lädt das Jupyter-Notebook automatisch. Für Kapitel 6 b
 |---|---|
 | `Lastprognose.ipynb` | Jupyter-Notebook mit gemeinsamem Beispiel und 16 Einzelfragen |
 | `daten/netzlast_transnetbw.csv` | Netzlast der Regelzone TransnetBW, 01.01.2024 bis 27.12.2026, MWh je Viertelstunde, deutsche Ortszeit |
-| `daten/temperatur_ulm.csv` | Lufttemperatur in 2 m Höhe, Station Ulm-Mähringen (15444), 31.12.2023 bis 27.12.2026, °C, stündlich, UTC |
+| `daten/temperatur_ulm.csv` | Lufttemperatur in 2 m Höhe, Station Ulm-Mähringen (15444), 31.12.2023 bis 27.12.2026, °C, stündlich, UTC (im Notebook auf Viertelstunden interpoliert) |
 
 ## Datenquellen und Lizenzen
 
